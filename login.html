@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login Page</title>
+  <script>
+    function checkPin() {
+      var pin = document.getElementById("pin").value;
+
+      // Replace "1234" with your real PIN
+      if (pin === "Nemuhuyuni@2024") {
+        // Redirect to another HTML file
+        window.location.href = "index poem.html";
+      } else {
+        alert("vhangs try again plz");
+      }
+    }
+  </script>
+</head>
+<body>
+  <h2>Enter PIN to Login</h2>
+  <input type="password" id="pin" placeholder="Enter PIN">
+  <button onclick="checkPin()">login</button>
+</body>
+</html>
